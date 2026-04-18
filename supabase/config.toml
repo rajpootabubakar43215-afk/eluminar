@@ -1,0 +1,10 @@
+project_id = "bqtkkawnkykvusjjlvov"
+
+[functions.fetch-server-status]
+verify_jwt = false
+
+[functions.fetch-all-servers]
+verify_jwt = false
+
+[functions.parse-leaderboard]
+verify_jwt = false
